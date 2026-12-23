@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cozinha Maranhense à Base do Edilson</title>
+<meta name="claude:search" content="Site do restaurante Cozinha Maranhense à Base do Edilson, em São Luís. Mostra pratos, avaliações, horários, endereço e botões para ligar e traçar rota. Visual verde-escuro, terracota e creme com padrão de azulejos.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#173d2f;--terra:#a9492b;--creme:#f6eedc;--tinta:#22251f;--fundo:#f6eedc;--titulo:#173d2f;--linha:#173d2f33;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--fundo:#14211b;--tinta:#ece4d2;--titulo:#f6eedc;--linha:#f6eedc33}}
+:root[data-theme="dark"]{--fundo:#14211b;--tinta:#ece4d2;--titulo:#f6eedc;--linha:#f6eedc33}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--fundo);color:var(--tinta);font:17px/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3,.marca{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--titulo);margin-bottom:18px}
+a{color:inherit}
+a:focus-visible{outline:3px solid #e3a55a;outline-offset:3px}
+.w{max-width:1040px;margin:auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--verde);color:var(--creme)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--verde);z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+nav a{text-decoration:none}
+nav div{display:flex;gap:18px;font-size:.95rem}
+.hero{background:var(--verde);color:var(--creme);padding:64px 0 72px}
+h1{font-size:clamp(2.3rem,7vw,4.6rem);max-width:15ch}
+.hero p{max-width:52ch;margin:20px 0 28px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.b{padding:13px 24px;border-radius:40px;border:1.5px solid currentColor;text-decoration:none;font-weight:600}
+.b.cheio{background:var(--terra);border-color:var(--terra);color:#fff}
+#status{margin-top:22px;font-weight:600}
+.azulejo{height:56px;background:radial-gradient(circle,var(--terra) 0 6px,transparent 7px) 0 0/56px 56px,radial-gradient(circle at 0 0,transparent 24px,#1f5c78 25px 30px,transparent 31px) 0 0/56px 56px,radial-gradient(circle at 100% 100%,transparent 24px,#1f5c78 25px 30px,transparent 31px) 0 0/56px 56px,#f6eedc}
+section{padding:68px 0}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;align-items:start}
+.anos{font:clamp(5rem,16vw,9rem)/1 "Young Serif",Georgia,serif;color:var(--terra)}
+.prato{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px 30px;padding:28px 0;border-top:1px solid var(--linha)}
+.prato h3{font-size:1.6rem;color:var(--titulo)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.links a{padding:18px 20px;border:1.5px solid var(--linha);border-radius:14px;text-decoration:none}
+.links a:hover{border-color:var(--terra)}
+.links b{display:block;color:var(--titulo);font-size:1.15rem}
+.hero{overflow:hidden;background:radial-gradient(circle at 80% 30%,#2b6a52,var(--verde) 60%)}
+.hero .w{position:relative}
+h1{text-shadow:0 6px 18px #0006}
+.hero{padding:96px 0 104px;text-align:center}
+.hero h1,.hero p{margin-left:auto;margin-right:auto}
+.hero .botoes{justify-content:center}
+#status{display:inline-block;margin-top:30px;padding:6px 18px;border:1px solid #f6eedc55;border-radius:30px;font-size:.95rem}
+.azulejo{height:28px;background-size:28px 28px;opacity:.9}
+#pedido h2,#menu h2{text-align:center}
+.b,.links a,.prato{transition:transform .2s,box-shadow .2s}
+.b:hover{transform:translateY(-3px);box-shadow:0 10px 20px #0004}
+.links a,.prato{box-shadow:0 8px 24px #0002}
+.prato{border:1px solid var(--linha);border-radius:16px;padding:26px;margin-bottom:18px}
+@media(prefers-reduced-motion:reduce){.b,.links a,.prato{transition:none}}
+.nota{background:var(--terra);color:#fff;text-align:center}
+.nota h2{color:#fff}
+.nota strong{display:block;font:5rem/1.1 "Young Serif",Georgia,serif}
+.estrelas{font-size:1.8rem;letter-spacing:4px;color:#ffe0a3}
+dl div{padding:14px 0;border-top:1px solid var(--linha)}
+dt{font-weight:600}
+address{font-style:normal;margin-bottom:22px}
+footer{background:var(--verde);color:var(--creme);padding:32px 0;text-align:center}
+@media(max-width:600px){.prato{grid-template-columns:1fr}nav div{width:100%;justify-content:space-between}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="w">
+ <a class="marca" href="#inicio">Cozinha do Edilson</a>
+ <div><a href="#tradicao">Tradição</a><a href="#menu">Menu</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></div>
+</nav></header>
+<main>
+<div class="hero" id="inicio"><div class="w">
+ <h1>O verdadeiro sabor da nossa terra</h1>
+ <p>Cozinha Maranhense à Base do Edilson. Tradição maranhense há mais de 50 anos servindo o sabor do Maranhão no Centro de São Luís. Puxe a cadeira e fique à vontade.</p>
+ <div class="botoes">
+  <a class="b cheio" href="#pedido">Faça seu pedido</a>
+  <a class="b" href="#menu">Ver menu</a>
+  <a class="b" href="tel:+5598992150506">Ligar</a>
+  <a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=R.+Alen%C3%A7ar+Campos,+31,+Centro,+S%C3%A3o+Lu%C3%ADs+-+MA">Como chegar</a>
+ </div>
+ <p id="status" aria-live="polite"></p>
+</div></div>
+<div class="azulejo" role="presentation"></div>
+
+<section id="pedido" style="padding-bottom:0"><div class="w">
+ <h2>Faça seu pedido</h2>
+ <div class="links">
+  <a target="_blank" rel="noopener" href="https://wa.me/message/YHQQDU727RD4O1"><b>Reservas e retirada</b>Pelo WhatsApp</a>
+  <a target="_blank" rel="noopener" href="https://www.ifood.com.br/delivery/sao-luis-ma/cozinha-marenhense-a-base-do-edilson-vila-bessa/2e343762-de82-4a44-bbbf-debd93935c1a"><b>Delivery</b>Somente pelo iFood</a>
+  <a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1jSCA5hIXGgdTwv0ET0V6DMg23D3N1uvs/view"><b>Cardápio</b>Peixes, camarões e mais</a>
+  <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cozinha+Maranhense+%C3%A0+Base+do+Edilson+Vila+Bessa+S%C3%A3o+Lu%C3%ADs+MA"><b>Localização</b>Abrir no Google Maps</a>
+ </div>
+ <p style="margin-top:18px"><a target="_blank" rel="noopener" href="https://www.instagram.com/basedoedilson">Siga @basedoedilson no Instagram</a></p>
+</div></section>
+
+<section id="tradicao"><div class="w duas">
+ <div><div class="anos">50+</div><p>anos de tradição</p></div>
+ <div><h2>Comida de casa, do jeito maranhense</h2>
+ <p>São mais de cinco décadas cozinhando para moradores, trabalhadores do Centro e visitantes que querem conhecer São Luís pelo prato. Aqui o peixe e o camarão são protagonistas, e a mesa é lugar de conversa sem pressa.</p>
+ <p style="margin-top:14px"><b>Comer no local</b> ou <b>pedir para viagem</b>: você escolhe.</p></div>
+</div></section>
+
+<section id="menu" style="padding-top:0"><div class="w">
+ <h2>Pratos da casa</h2>
+ <article class="prato"><h3>Mexido de Camarão</h3><p>Camarão envolvido no tempero da casa, saboroso e reconfortante.</p></article>
+ <article class="prato"><h3>Peixada Natural</h3><p>Peixe cozido em caldo leve, que valoriza o sabor fresco dos ingredientes.</p></article>
+ <article class="prato"><h3>Caril de Peixe</h3><p>Peixe em molho aromático e encorpado, ótimo com arroz.</p></article>
+ <p><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1jSCA5hIXGgdTwv0ET0V6DMg23D3N1uvs/view">Ver o cardápio completo</a></p>
+</div></section>
+
+<section class="nota" id="avaliacoes"><div class="w">
+ <h2>O que dizem os clientes</h2>
+ <strong>4,8</strong>
+ <div class="estrelas" role="img" aria-label="Nota 4,8 de 5">★★★★★</div>
+ <p>98 avaliações</p>
+</div></section>
+
+<section id="visite"><div class="w duas">
+ <div><h2>Horários</h2><dl>
+  <div><dt>Almoço, de terça a domingo</dt><dd>11h30 às 16h</dd></div>
+  <div><dt>Jantar, de terça a sábado</dt><dd>18h às 22h</dd></div>
+  <div><dt>Segunda-feira</dt><dd>Fechado</dd></div>
+ </dl></div>
+ <div><h2>Onde estamos</h2>
+  <address>R. Alençar Campos, 31, Centro<br>São Luís - MA<br><a href="tel:+5598992150506">(98) 99215-0506</a></address>
+  <div class="botoes">
+   <a class="b cheio" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=R.+Alen%C3%A7ar+Campos,+31,+Centro,+S%C3%A3o+Lu%C3%ADs+-+MA">Traçar rota</a>
+   <a class="b" href="tel:+5598992150506">Ligar agora</a>
+  </div>
+ </div>
+</div></section>
+</main>
+<div class="azulejo" role="presentation"></div>
+<footer><div class="w">Cozinha Maranhense à Base do Edilson · São Luís - MA</div></footer>
+<script>
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll(".links a,.prato").forEach(function(c){
+ function volta(){c.style.transform=""}
+ c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform="perspective(700px) rotateX("+(-y*4)+"deg) rotateY("+(x*4)+"deg) translateY(-4px)"});
+ ["pointerleave","pointerup","pointercancel"].forEach(function(n){c.addEventListener(n,volta)});
+});
+(function(){
+ var d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Fortaleza"}));
+ var dia=d.getDay(),m=d.getHours()*60+d.getMinutes();
+ var t="○ Fechado agora. Confira os horários abaixo.";
+ if(dia!==1&&m>=690&&m<960)t="● Aberto agora · almoço até 16h";
+ if(dia!==1&&dia!==0&&m>=1080&&m<1320)t="● Aberto agora · jantar até 22h";
+ document.getElementById("status").textContent=t;
+})();
+</script>
+</body>
+</html>
